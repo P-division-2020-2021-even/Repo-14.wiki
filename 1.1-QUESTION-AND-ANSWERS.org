@@ -17,3 +17,4 @@
 |16|Should the controls be static or on Mobile?|Mobile|FUNCTION|
 |17|Do u prefer any design or shape|No|FUNCTION|
 |18|Do u need any type of sound in it like "beep"|Yes|FUNCTION|
+|19|Thickness of frisbee|0.25ft|CONSTRAINT|
