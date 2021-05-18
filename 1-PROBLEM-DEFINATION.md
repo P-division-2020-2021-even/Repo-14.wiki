@@ -1,4 +1,4 @@
-.There is a need of Frisbee Throwing Machine which is used to play with dog.
+* There is a need of Frisbee Throwing Machine which is used to play with dog.
 
 The machine should be light weight, and it should be able to controlled semi-automatic. it should work on battery and be chargeable
 
