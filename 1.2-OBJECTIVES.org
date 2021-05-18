@@ -1,4 +1,4 @@
-|*SI NO*|*OBJECTIVES*|
+|*SI NO*|OBJECTIVES|
 |1|Machine should be eco-friendly|
 |2|Machine should have maximum projectile distance, adjustable angle and adjustable speed|
 |3|The frisbee should travel 30ft|
