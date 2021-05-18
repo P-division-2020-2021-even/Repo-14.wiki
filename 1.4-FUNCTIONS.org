@@ -1,5 +1,5 @@
 |SI NO|FUNCTIONS|
-|1|There should be no special features in the macjine|
+|1|There should be no special features in the machine|
 |2|The machine should be semi automatic|
 |3|The machine should have timer|
 |4|The machine should contain light weight materials|
