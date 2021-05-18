@@ -1,0 +1,8 @@
+|SI NO|FUNCTIONS|
+|1|There should be no special features in the macjine|
+|2|The machine should be semi automatic|
+|3|The machine should have timer|
+|4|The machine should contain light weight materials|
+|5|The machine should be mobile controlled|
+|6|The machine should make sound whenever it is started or shutdown.|
+|7|There is no preference in design or shape.|
