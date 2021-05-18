@@ -1,5 +1,5 @@
 # NEED STATMENT
-There is a need of Frisbee Throwing Machine which is used to play with dog. the frisbee is sporting item whenever throw the dog bring it back
+There is a need of Frisbee Throwing Machine which is used to play with dog. the frisbee is sporting item whenever thrown the dog bring it back
 
    The machine should be light weight, and it should be able to controlled semi-automatic. it should work on battery and be chargeable.
 
