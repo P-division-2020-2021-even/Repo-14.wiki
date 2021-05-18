@@ -3,7 +3,7 @@
 |2|Cost of the machine|3000-4000|CONSTRAINT|
 |3|weight of the machine|less than 4 kg|CONSTRAINT|
 |4|features of machine|It should have maximum projectile distance, adjustable angle,adjustable speed|OBJECTIVE|
-|5|what must be the size of the machine|3ftx3ftx3ft|CONSTRAINT|
+|5|what must be the dimension of the machine|3ftx3ftx3ft|CONSTRAINT|
 |6|how much distance it should it travel|30ft|OBJECTIVE|
 |7|How many frisbee can the machine take at the time|1|OBJECTIVE|
 |8|special features of machine|No need|FUNCTION|
