@@ -1,2 +1,7 @@
-|||
-|||
+|*SI NO*|*OBJECTIVES*|
+|1|Machine should be eco-friendly|
+|2|Machine should have maximum projectile distance, adjustable angle and adjustable speed|
+|3|The frisbee should travel 30ft|
+|4|The machine should launch one frisbee at a time|
+|5|The machine should be made within two weeks|
+|6|Machine should run on battery|
