@@ -1,3 +1,18 @@
 |SI NO|QUESTION|ANSWER|OBJECTIVES/CONSTRAINT/FUNCTION|
+|1|machine should be eco-friendly|||
+|2|Cost of the machine|||
+|3|weight of the machine|||
+|4|features of machine|||
+|5|what must be the size of the machine|||
+|6|how much distance it should it travel|||
+|7|How many frisbee can the machine take at the time|||
+|8|special features of machine|||
+|9|After how many days do you want the machine|||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
 |||||
 |||||
