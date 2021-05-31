@@ -6,7 +6,6 @@
 |4|Should be well controlled|
 |5|No perference in design or shape|
 |6|Should make beep sound when started.|
-
 *FUCTION TREE*
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210524-WA0020.jpg]]
 
@@ -20,5 +19,11 @@
 |6|machine off|control panel|stop button|small led lights|electricity or battery power|
 |7|parts of the machine|screw's|remote| switch's|socket's|
 
+				
+**concept design**
+![](https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0004.jpg)
+![](https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0006.jpg)
+![](https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0005.jpg)
+![](https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0007.jpg)
 					
 
