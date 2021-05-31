@@ -1,0 +1,11 @@
+**All identified fuction**
+|SI NO |FUNCTIONS|
+|1|The machine should be semi automatic|
+|2|It should have timer.|
+|3|Material used should be light in weight|
+|4|Should be well controlled|
+|5|No perference in design or shape|
+|6|Should make beep sound when started.|
+
+*FUCTION TREE*
+[[https://drive.google.com/file/d/1XDWLMA2OCX58X33n5wuQdnWrFYk5Hx-p/view?usp=sharing]]
