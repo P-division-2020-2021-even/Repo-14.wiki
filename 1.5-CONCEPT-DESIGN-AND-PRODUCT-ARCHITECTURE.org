@@ -1,14 +1,16 @@
 **All identified fuction**
-|SI NO |FUNCTIONS|
-|1|The machine should be semi automatic|
-|2|It should have timer.|
-|3|Material used should be light in weight|
-|4|Should be well controlled|
-|5|No perference in design or shape|
-|6|Should make beep sound when started.|
-*FUCTION TREE*
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210524-WA0020.jpg]]
-
+|Serial no|	Functions|
+|1.|	Storing the disc|
+|2.|	Holding the disc|
+|3.|	Releasing one disc at a time|
+|4.|	Throwing the disc|
+|5.|	Motor to provide speed to disc|
+|6.|	Moving disc in path|
+|7.|	Moving the machine|
+|8.|	elevating the platform|
+|9.|	changing direction of machine|
+|10.|	Casing the Machine|
+|11.|	Keeping a count of a disc is thrown|
 **MORPHOLOGICAL CHART**
 |Serial No|Subfunctions	|Means 1|Means 2|Means 3|Means 4|
 |1|store the frisbee|can|ring|plane plates||	
