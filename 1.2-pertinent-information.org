@@ -13,6 +13,7 @@ The machines cost should be of under 4000 rupees and should be made in 2 weeks o
 2.Youtube videos.
 3.gathering information from electronics shops.
 
+
 *** * Frisbee launcher.
 youtube video-https://www.youtube.com/watch?v=p-MQ-b-Nj8c
 In this video machine uses wheel to launch.
@@ -25,6 +26,7 @@ In this video machine uses wheel to launch.
 |4.	|wooden Path|	to set the path of the disc to be launched|
 
 *** Some similar products in market.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/maxresdefault.jpg]]
 
 
 
