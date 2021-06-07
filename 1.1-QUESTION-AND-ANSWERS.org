@@ -13,6 +13,7 @@
 |12|How many frisbee it should launch |one at a time|objective|
 |13|Should it lauch at an angle |yes|Function|
 |14.|mahine should be movable?|yes|objective|
+|15.|battery backup|1-2hr|constraint|
 
 *** 1.1 objectives
 |serial number|	objective|
@@ -33,6 +34,7 @@ precise, controlled manner|
 |5|	The machine should make sound whenever it is started or shutdown.|
 |7|	There is no preference in design or shape.|
 |8.|It should launch at particular angle|
+|9.|1 to 2 hours of battery backup|
 
 *** 1.3 Function
 |Serial NO.|	Functions|
