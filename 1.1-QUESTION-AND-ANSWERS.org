@@ -13,7 +13,7 @@
 |12|How many frisbee it should launch |one at a time|objective|
 |13|Should it lauch at an angle |yes|Function|
 |14.|mahine should be movable?|yes|objective|
-|15.|battery backup|1-2hr|constraint|
+|15.|how much should be the battery backup|1-2hr|constraint|
 
 *** 1.1 objectives
 |serial number|	objective|
