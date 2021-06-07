@@ -1,13 +1,13 @@
-|Serial no|	Questions|	Answers|	Objective\function\constrain|
+|Serial no|	Questions|	Answers|	Objective\function\constraint|
 |1.|	what is the purpose of frisbee throwing machine|To play with pets like dog.|	objective|
-|2.|	What should be the size of frisbee and machine|	frisbee=(15-20)cm,Machine = 1*1m	|Constrain|
-|3.|	What should be the weight of machine	|Machine should be movable there is no constrain on weight|	Constrain|
-|4.|	What should be the range of the frisbee throwing machine|	The range should be adjustable according to user needs|	Constrain|
+|2.|	What should be the size of frisbee and machine|	frisbee=(15-20)cm,Machine = 1*1m	|Constraint|
+|3.|	What should be the weight of machine	|Machine should be movable there is no constrain on weight|	Constraint|
+|4.|	What should be the range of the frisbee throwing machine|	The range should be adjustable according to user needs|	Constraint|
 |5.|	On what power source should the machine run|	The machine should be able to run on ac provided by the user|	Function|
-|6.|	What should be the cost of machine|	3000-4000 rs	|Constrain|
+|6.|	What should be the cost of machine|	3000-4000 rs	|Constraint|
 |7.|	Machine should be automatic semiautomatic or manual|	Semi automatic|	Function|
 |8.|	What should be the frequency of throwing the frisbee|	Min 5 disc per minute	|Function|
-|9.|	Any material preferences|	material should be light,sturdy and disc should not be sharp|	Constrain|
+|9.|	Any material preferences|	material should be light,sturdy and disc should not be sharp|	Constraint|
 |10.|	Any additional features	|Machine should be movable and height should be adjustable|	Function|
 |11|Should the target point be fixed|Yes|Objective|
 |12|How many frisbee it should launch |one at a time|objective|
