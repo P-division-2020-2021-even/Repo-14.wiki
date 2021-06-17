@@ -48,7 +48,28 @@ Assigning weightage to objectives.
 
 * 1.5.2
 * PUGH-chart
-|||||||
-|||||||
-|||||||				
+|*Objective|*Weightage|*Design 1|*Design 2|*Design 3|*Design 4|
+|Safety||||DATUM||
+|Ease of use||||DATUM||
+|Portability||||DATUM||
+|Use of standard parts||||DATUM||
+|Cost||||DATUM||
+|+ Score||||DATUM||
+|- Score||||DATUM||
+|*Total||||DATUM||
+
+*1.5.3
+*JUSTIFICATION
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+v
+|||||				
 
