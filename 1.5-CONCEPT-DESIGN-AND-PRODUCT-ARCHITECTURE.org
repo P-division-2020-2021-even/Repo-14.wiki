@@ -1,4 +1,4 @@
-**All identified fuction**
+* All identified fuction
 |Serial no|	Functions|
 |1.|	Storing the Frisbee|
 |2.|	Holding the Frisbee|
@@ -26,9 +26,27 @@
 |7|parts of the machine|screw's|remote| switch's|socket's|
 
 				
-**concept design**
+* concept design
+** Design 1
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0004.jpg]]
+** Design 2
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0006.jpg]]
+** Design 3
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0005.jpg]]
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0007.jpg]]				
+** Design 4
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0007.jpg]]
+
+* 1.5.1
+* Concept selection.
+Assigning weightage to objectives.
+|* Objectives|* Weightage|
+|Safety||
+|Ease of use||
+|Portability||
+|Use of standard parts||
+|cost||	
+
+* 1.5.2
+* PUGH-chart
+|||||||		
 
