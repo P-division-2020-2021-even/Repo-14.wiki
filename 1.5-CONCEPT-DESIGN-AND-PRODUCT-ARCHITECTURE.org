@@ -60,7 +60,7 @@ Assigning weightage to objectives.
 
 * 1.5.3
 ** JUSTIFICATION
-|Design concept NO|*Objective*|*Score Given*|*Justification*|
+|**Design concept NO**|*Objective*|*Score Given*|*Justification*|
 |1|Safety|||
 ||Ease of Use|||
 ||Portability|||
