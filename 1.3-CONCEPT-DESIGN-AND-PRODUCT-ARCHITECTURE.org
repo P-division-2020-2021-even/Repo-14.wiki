@@ -56,7 +56,7 @@ Assigning weightage to objectives.
 |Cost     |2        |-       |+       |DATUM   |+       |
 |+ Score  |         |+0      |+3      |0       |+10     |
 |- Score  |         |-20     |-6      |0       |-14     |
-|*Total   |         |-20     |-5     |0       |-4      |
+|*Total   |         |-20     |-3     |0       |-4      |
 
 * 1.5.3
 ** JUSTIFICATION
