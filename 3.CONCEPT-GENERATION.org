@@ -18,7 +18,7 @@
 *** MORPHOLOGICAL CHART
 |Serial No|Subfunctions	|Means 1|Means 2|Means 3|Means 4|
 |1|store the frisbee|can|ring|sensor|wooden plank|	
-|2|sensor|IR sensor|partical sensor|touch sensor|hopper|
+|2|sensor|IR sensor|partical sensor|touch sensor||
 |3|gripping the frisbe|gripper belt|robotic clamp|arm|gears|
 |4|launching the frisbee|PMDC motor|12v battery|server motor|dc motor|
 |5|machine on|control panel|start button|small led lights|electricity or battery power|
