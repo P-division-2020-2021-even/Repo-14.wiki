@@ -53,10 +53,10 @@ Assigning weightage to objectives.
 |Ease of use|||-|DATUM||
 |Portability|||-|DATUM||
 |Use of standard parts|||--|DATUM||
-|Cost||||DATUM||
-|+ Score||||DATUM||
-|- Score||||DATUM||
-|*Total||||DATUM||
+|Cost|||--|DATUM||
+|+ Score||||0||
+|- Score||||0||
+|*Total||||0||
 
 * 1.5.3
 ** JUSTIFICATION
