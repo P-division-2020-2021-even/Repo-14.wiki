@@ -52,20 +52,20 @@ Assigning weightage to objectives.
 |Safety|5|- -|0|DATUM|--|
 |Ease of use|4|-|0|DATUM|-|
 |Portability|1|-|-|DATUM|-|
-|Use of standard parts|3|+|--|DATUM|-|
-|Cost|2|+|--|DATUM|+|
-|+ Score||+5|+0|0|+2|
-|- Score||-15|-10|0|-12|
-|*Total||-10|-10|0|-10|
+|Use of standard parts|3|-|--|DATUM|-|
+|Cost|2|-|--|DATUM|+|
+|+ Score||+0|+0|0|+2|
+|- Score||-20|-11|0|-12|
+|*Total||-20|-11|0|-10|
 
 * 1.5.3
 ** JUSTIFICATION
 |**Design concept NO**|*Objective*|*Score Given*|*Justification*|
-|1|Safety|--||
-||Ease of Use|-||
-||Portability|-||
-||Use of standard parts|+||
-||Cost|+||
+|1|Safety|--|It is not safe because the belt can hit user|
+||Ease of Use|-|It is easy to use but the effort is required to pull the belt|
+||Portability|-|Belt can be weaken after certain days of use |
+||Use of standard parts|-|No use of standard parts|
+||Cost|-|Cost is cheaper than design 3|
 |2|Safety|0|It is safe to use|
 ||Ease of Use|0|Easy to use|
 ||Portability|-|It is little bit heavy from design 3|
@@ -76,13 +76,8 @@ Assigning weightage to objectives.
 ||Portability|Datum|Movable|
 ||Use of standard parts|Datum|All parts are available in market|
 ||Cost|Datum|Cost are affordable|
-|4|Safety|||
-||Ease of Use|||
-||Portability|||
-||Use of standard parts|||
-||Cost|||
-|5|Safety|||
-||Ease of Use|||
-||Portability|||
-||Use of standard parts|||
-||Cost|||
+|4|Safety|--|If the two wheels crash due to gravity or loose connection it can hit user|
+||Ease of Use|-||
+||Portability|-||
+||Use of standard parts|-||
+||Cost|+||
