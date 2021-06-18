@@ -42,9 +42,9 @@ Assigning weightage to objectives.
 |Objectives|Weightage|
 |Safety|5|
 |Ease of use|4|
-|Portability|2|
+|Portability|1|
 |Use of standard parts|3|
-|cost|1|	
+|cost|2|	
 
 * 1.5.2
 * PUGH-chart
