@@ -1,4 +1,4 @@
-* 1.5.1
+
 * Concept selection.
 Assigning weightage to objectives.
 |Objectives|Weightage|
@@ -8,7 +8,7 @@ Assigning weightage to objectives.
 |Use of standard parts|3|
 |cost|2|	
 
-* 1.5.2
+*A
 * PUGH-chart
 |Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
 |Safety   |5        |- -     |0       |DATUM   |--      |
@@ -20,7 +20,7 @@ Assigning weightage to objectives.
 |- Score  |         |-20     |-6      |0       |-14     |
 |*Total   |         |-20     |-3     |0       |-4      |
 
-* 1.5.3
+*B
 ** JUSTIFICATION
 |**Design concept NO**|*Objective*|*Score Given*|*Justification*|
 |1|Safety|--|It is not safe because the belt can hit user|
@@ -44,10 +44,11 @@ Assigning weightage to objectives.
 ||Use of standard parts|-|No standard parts|
 ||Cost|+|Cost is not affordable|
 
-* Concept Selected
+* C
 The concept we have selected is Design concept 3
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0005.jpg]]
 
+* D
 * Sub system identified
 |Base	|Launching Unit|	Disc storage unit|
 |Material interaction|	yes|	--|
