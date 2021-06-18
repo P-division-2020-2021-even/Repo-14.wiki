@@ -84,3 +84,17 @@ Assigning weightage to objectives.
 
 * Concept Selected
 The concept we have selected is Design concept 3
+
+* Sub system identified
+|Base	|Launching Unit|	Disc storage unit|
+|Material interaction|	yes|	--|
+|Data Interaction	|--|	--|
+|Spatial Interaction	|--	|--|
+|Launching Unit	Base	|Disc storage unit|
+|Material interaction	|yes|	yes|
+|Data Interaction	|--|	yes|
+|Spatial Interaction	|--	|yes|
+|Disc storage unit_	|Base|	Launching Unit|
+|Material interaction|	--|	yes|
+|Data Interaction|	--|	yes|
+|Spatial Interaction	|--|	yes|
