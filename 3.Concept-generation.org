@@ -1,0 +1,38 @@
+* All identified fuction
+|Serial no|	Functions|
+|1.|	Storing the Frisbee|
+|2.|	Holding the Frisbee|
+|3.|	Releasing one Frisbee at a time|
+|4.|	Throwing the Frisbee|
+|5.|	Motor to provide speed to Frisbee|
+|6.|	Moving disc in path|
+|7.|	Moving the machine|
+|8.|	elevating the platform|
+|9.|	changing direction of machine|
+|10.|	Casing the Machine|
+|11.|	Keeping a count of a Frisbee is thrown|
+
+*** Function Tree
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tabbbbb.png]]
+
+*** MORPHOLOGICAL CHART
+|Serial No|Subfunctions	|Means 1|Means 2|Means 3|Means 4|
+|1|store the frisbee|can|ring|plane plates|wooden block|	
+|2|sensor|IR sensor|partical sensor|touch sensor|hopper|
+|3|gripping the frisbe|gripper belt|robotic clamp|arm|gears|
+|4|launching the frisbee|PMDC motor|12v battery|server motor|dc motor|
+|5|machine on|control panel|start button|small led lights|electricity or battery power|
+|6|machine off|control panel|stop button|small led lights|electricity or battery power|
+|7|parts of the machine|screw's|remote| switch's|socket's|
+
+				
+* concept design
+** Design 1
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0004.jpg]]
+** Design 2
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0006.jpg]]
+** Design 3
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0005.jpg]]
+** Design 4
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0007.jpg]]
+
