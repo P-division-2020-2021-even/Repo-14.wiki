@@ -81,3 +81,6 @@ Assigning weightage to objectives.
 ||Portability|-|It is not portable compared to Design 3|
 ||Use of standard parts|-|No standard parts|
 ||Cost|+|Cost is not affordable|
+
+* Concept Selected
+The concept we have selected is Design concept 3
