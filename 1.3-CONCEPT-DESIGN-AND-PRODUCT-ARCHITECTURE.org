@@ -71,11 +71,11 @@ Assigning weightage to objectives.
 ||Portability|-|It is little bit heavy from design 3|
 ||Use of standard parts|-|It requires extra tyre then design 3|
 ||Cost|--|little but costly from Design 3|
-|3|Safety||It is safe to use|
-||Ease of Use||It is easy to use|
-||Portability|||
-||Use of standard parts||All parts are available in market|
-||Cost||Cost are affordable|
+|3|Safety|Datum|It is safe to use|
+||Ease of Use|Datum|It is easy to use|
+||Portability|Datum|Movable|
+||Use of standard parts|Datum|All parts are available in market|
+||Cost|Datum|Cost are affordable|
 |4|Safety|||
 ||Ease of Use|||
 ||Portability|||
