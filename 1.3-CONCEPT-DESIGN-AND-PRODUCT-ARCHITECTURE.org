@@ -40,11 +40,11 @@
 * Concept selection.
 Assigning weightage to objectives.
 |Objectives|Weightage|
-|Safety||
-|Ease of use||
-|Portability||
-|Use of standard parts||
-|cost||	
+|Safety|5|
+|Ease of use|4|
+|Portability|2|
+|Use of standard parts|3|
+|cost|1|	
 
 * 1.5.2
 * PUGH-chart
