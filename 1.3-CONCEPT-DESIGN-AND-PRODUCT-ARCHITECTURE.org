@@ -49,10 +49,10 @@ Assigning weightage to objectives.
 * 1.5.2
 * PUGH-chart
 |Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
-|Safety||||DATUM||
-|Ease of use||||DATUM||
-|Portability||||DATUM||
-|Use of standard parts||||DATUM||
+|Safety|||0|DATUM||
+|Ease of use|||-|DATUM||
+|Portability|||-|DATUM||
+|Use of standard parts|||--|DATUM||
 |Cost||||DATUM||
 |+ Score||||DATUM||
 |- Score||||DATUM||
@@ -66,16 +66,16 @@ Assigning weightage to objectives.
 ||Portability|||
 ||Use of standard parts|||
 ||Cost|||
-|2|Safety|||
-||Ease of Use|||
+|2|Safety|0|It is safe to use|
+||Ease of Use|0|Easy to use|
+||Portability|-|It is little bit heavy from design 3|
+||Use of standard parts|-|It requires extra tyre then design 3|
+||Cost|--|little but costly from Design 3|
+|3|Safety||It is safe to use|
+||Ease of Use||It is easy to use|
 ||Portability|||
-||Use of standard parts|||
-||Cost|||
-|3|Safety|||
-||Ease of Use|||
-||Portability|||
-||Use of standard parts|||
-||Cost|||
+||Use of standard parts||All parts are available in market|
+||Cost||Cost are affordable|
 |4|Safety|||
 ||Ease of Use|||
 ||Portability|||
