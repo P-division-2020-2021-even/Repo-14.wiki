@@ -1,4 +1,4 @@
-# BILL OF MATERIAL REQUIRED
+* BILL OF MATERIAL REQUIRED
 |SR NO|Part Name|Material with which part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |1||||||
 |2||||||
