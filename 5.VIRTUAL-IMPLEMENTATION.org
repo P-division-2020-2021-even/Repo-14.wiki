@@ -22,7 +22,7 @@
 |20|Wheel|Plastic|--|2|--|
 
 * CIRCUIT DIAGRAM
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/circuit%20diagram.jpeg]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/CIRCUIT.png]]
 ** SUB PARTS
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.png]]
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/table%202.png]]
