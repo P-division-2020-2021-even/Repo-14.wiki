@@ -42,6 +42,12 @@
 *** HOLDING UNIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.png]]
 
+*** FRISBEE HOLDER
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.png]]
+
+*** BASE of launching unit
+[[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base.png]]
+
 *** LAUNCHING UNIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20launching%20unit.png]]
 
