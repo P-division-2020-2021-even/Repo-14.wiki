@@ -21,8 +21,17 @@
 |19|U clamp|Aluminium|To fix motors|2|--|
 |20|Wheel|Plastic|--|2|--|
 
-* FLOW CHART
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210625-WA0000.jpg]]
+* STORING UNIT.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/storage%20unit.jpg]]
+
+* LAUNCHING UNIT.
+ [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/launching%20unit.jpg]]
+
+* FRISBEE MOVING UNIT.
+  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20moving%20unit.jpg]]
+
+* FLOW CHART.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/flowchart.jpg]]
 
 * CIRCUIT DIAGRAM
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/CIRCUIT.png]]
