@@ -21,6 +21,7 @@
 |18|Square Pipe|Aluminium|120cm|--|--|
 |19|U clamp|Aluminium|To fix motors|2|--|
 |20|Wheel|Plastic|--|2|--|
+* 5.2 FLOW CHART
 
 * STORING UNIT.
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/storage%20unit.jpg]]
@@ -31,7 +32,7 @@
 * FRISBEE MOVING UNIT.
   [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20moving%20unit.jpg]]
 
-* 5.2 FLOW CHART.
+* OVERALL FLOW CHART.
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/flowchart.jpg]]
 
 * 5.3 CIRCUIT DIAGRAM
@@ -45,7 +46,7 @@
 ** CIRCUIT FOR FRISBEE MOVING UNIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pushing%20the%20frisbee.png]] 
 
-** 5.4 OVER ALL CIRCUIT
+** OVER ALL CIRCUIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/overall%20circuit%20.png]]
 
 ** SUB PARTS
