@@ -49,7 +49,7 @@
 ** OVER ALL CIRCUIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/overall%20circuit%20.png]]
 
-** 5.5 SUB PARTS
+** 5.4 SUB PARTS
 *** BASE
 [[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base%201.png]]
 
