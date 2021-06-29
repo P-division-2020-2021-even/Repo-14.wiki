@@ -14,11 +14,11 @@ The machines cost should be of under 4000 rupees and should be made in 2 weeks o
 3.gathering information from electronics shops.
 
 
-*** * Frisbee launcher.
+***  Frisbee launcher.
 youtube video-https://www.youtube.com/watch?v=p-MQ-b-Nj8c
 In this video machine uses wheel to launch.
 
-***Components required and their mechanism.
+*** Components required and their mechanism.
 |Serial No.|	Electrical\Mechanical components|	Mechanism involved|
 |1.|	Actuator	|Used to provide high revolution speed to the wheel|
 |2.|	Power supply|	Ac power supply to run the machine|
