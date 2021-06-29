@@ -1,3 +1,4 @@
+* 5.1
 * BILL OF MATERIAL REQUIRED
 |SR NO|Part Name|Material with which part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
 |1|Arduino num pad|--|To give commands|1|--|
@@ -30,10 +31,10 @@
 * FRISBEE MOVING UNIT.
   [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20moving%20unit.jpg]]
 
-* FLOW CHART.
+* 5.2 FLOW CHART.
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/flowchart.jpg]]
 
-* CIRCUIT DIAGRAM
+* 5.3 CIRCUIT DIAGRAM
 
 ** LAUNCHING UNIT CIRCUIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/launching%20unit%20circuit.png]]
@@ -63,6 +64,6 @@
 *** LAUNCHING UNIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20launching%20unit.png]]
 
-** ASSEMBLY
+** 5.4 ASSEMBLY
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/complete%20setup.png]]
 
