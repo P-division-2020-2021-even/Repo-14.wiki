@@ -68,8 +68,8 @@
 *** DC MOTOR
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
 
-*** NOTIFICATION UNIT
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/NOTIFICATION%20UNIT%20%5E.jpg]]
+*** INDICATION UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/indication%20unit.jpg]]
 
 *** IR SENSOR
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/sensor%20%5E.png]]
