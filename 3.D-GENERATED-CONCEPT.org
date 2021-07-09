@@ -1,0 +1,16 @@
+* MORPHOLOGICAL CHART
+|Serial No|Subfunctions	|Means 1|Means 2|Means 3|Means 4|
+|1|store the frisbee|can|ring|sensor|wooden plank|
+| |                 |  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/can.jpg]]  |[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/ring.jpg]] |   [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/ir%20sensor.jpg]]   |  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/wooden%20planks.jpg]]          |	
+|2|sensor|IR sensor|partical sensor|touch sensor||
+| |      | [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/ir%20sensor.jpg]]        | [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/particle%20sensor.jpg]]               |   [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/touch%20sensor.jpg]]        ||	
+|3|gripping the frisbe|gripper belt|robotic clamp|arm|gears|
+|||[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/griper%20belt.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/robtic%20clamp.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/arm.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/gears.jpg]]|	
+|4|launching the frisbee|PMDC motor|12v battery|server motor|dc motor|
+|||[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pmdc%20motor.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/12%20v.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/server.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/dc.jpg]]|	
+|5|machine on|control panel|start button|small led lights|electricity or battery power|
+|||[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/control%20pan.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/start%20button.png]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/led%20lights.jpg]]||	
+|6|machine off|control panel|stop button|small led lights|electricity or battery power|
+|||[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/control%20pan.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/stop%20button.png]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/led%20lights.jpg]]||	
+|7|parts of the machine|screw's|remote| switch's|socket's|
+|||[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/screws.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/remote.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/switches.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/sockets.jpg]]|	
