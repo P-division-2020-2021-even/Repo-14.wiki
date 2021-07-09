@@ -1,0 +1,79 @@
+* 5.1
+* BILL OF MATERIAL REQUIRED
+|SR NO|Part Name|Material with which part is made up of|Specifications of the part|Quantity required|Fabrication process if needed|
+|1|Arduino num pad|--|To give commands|1|--|
+|2|Bolts|Iron|15mm|20|--|
+|3|Base|High density foam sheet|--|223m|Lathe machine, Drilling|
+|4|Casing|Acrylic sheet|--|1*1m|--|
+|5|DC geared motor|--|12v,20rpm|3|--|
+|6|DC motor basic|--|12v,20rpm|3|--|
+|7|IR sensor|--|--|1|--|
+|8|L clam|Aluminium|Tofix rodes|2|--|
+|9|LED bulb|--|--|3|--|
+|10|Micro servo motor|--|180 degree|1|--|
+|11|Micro controller|Arduino Mega|AT2560|2|--|
+|12|Motor Driver|--|L298N|6|--|
+|13|Motor Clamp|Aluminium|To fix motor|6|--|
+|14|Relay|--|--|1|--|
+|15|Resistors|--|For connections|8|--|
+|16|Singlr strained wires|--|To make connections|3m|--|
+|17|Storagde|Acrylic Sheets|--|2*2m|--|
+|18|Square Pipe|Aluminium|120cm|--|--|
+|19|U clamp|Aluminium|To fix motors|2|--|
+|20|Wheel|Plastic|--|2|--|
+* 5.2 FLOW CHART
+
+* STORING UNIT.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/STORAGE%20UNIT%20%5E.jpg]]
+
+* LAUNCHING UNIT.
+ [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/LAUNCHING%20UNIT%5E.jpg]]
+
+* NOTIFICATION UNIT.
+  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/NOTIFICATION%20UNIT%20%5E.jpg]]
+
+* INTEGRATED FLOW CHART.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/integrated%20flow%20chart.jpg]]
+
+* 5.3 CIRCUIT DIAGRAM
+
+** LAUNCHING UNIT CIRCUIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/launching%20unit%20circuit.png]]
+
+** STORING UNIT CIRCUIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Sensing%20the%20frisbeee.png]]
+
+** CIRCUIT FOR FRISBEE MOVING UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pushing%20the%20frisbee.png]] 
+
+** OVER ALL CIRCUIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/overall%20circuit%20.png]]
+
+** 5.4 SUB PARTS
+*** BASE
+[[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base%201.png]]
+
+*** HOLDING UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.png]]
+
+*** FRISBEE HOLDER
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.png]]
+
+*** BASE of launching unit
+[[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base.png]]
+
+*** LAUNCHING UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20launching%20unit.png]]
+
+*** DC MOTOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
+
+*** NOTIFICATION UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/NOTIFICATION%20UNIT%20%5E.jpg]]
+
+*** IR SENSOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/sensor%20%5E.png]]
+
+** ASSEMBLY
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/complete%20setup.png]]
+
