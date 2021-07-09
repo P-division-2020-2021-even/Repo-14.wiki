@@ -69,7 +69,7 @@
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
 
 *** ARDUINO UNO
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/ARDUINO%20UNO%20%5E.jpg]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/ARDUINO%20UNO%20XD%20%5E.png]]
 
 *** INDICATION UNIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/indication%20unit.jpg]]
