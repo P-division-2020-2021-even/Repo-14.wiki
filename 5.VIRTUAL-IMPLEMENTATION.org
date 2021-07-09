@@ -24,16 +24,16 @@
 * 5.2 FLOW CHART
 
 * STORING UNIT.
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/storage%20unit.jpg]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/STORAGE%20UNIT%20%5E.jpg]]
 
 * LAUNCHING UNIT.
- [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/launching%20unit.jpg]]
+ [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/LAUNCHING%20UNIT%5E.jpg]]
 
-* FRISBEE MOVING UNIT.
-  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20moving%20unit.jpg]]
+* NOTIFICATION UNIT.
+  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/NOTIFICATION%20UNIT%20%5E.jpg]]
 
-* OVERALL FLOW CHART.
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/flowchart.jpg]]
+* INTEGRATED FLOW CHART.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/integrated%20flow%20chart.jpg]]
 
 * 5.3 CIRCUIT DIAGRAM
 
@@ -65,6 +65,11 @@
 *** LAUNCHING UNIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20launching%20unit.png]]
 
+*** DC MOTOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
+
+*** NOTIFICATION UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/NOTIFICATION%20UNIT%20%5E.jpg]]
 ** ASSEMBLY
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/complete%20setup.png]]
 
