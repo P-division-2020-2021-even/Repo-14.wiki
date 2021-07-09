@@ -1,10 +1,10 @@
 * PUGH CHART
 |OBJECTIVES|WEIGHTAGE|DESIGN IDEA 1|DESIGH IDEA 2|DESIGH IDEA 3|DESIGH IDEA 4|
-|safety||--||DATUM||
-|ease of use||-||DATUM||
-|potability||-||DATUM||
-|Use of standard parts||||DATUM||
-|cost||||DATUM||
+|safety||--|0|DATUM|--|
+|ease of use||-|0|DATUM|++|
+|potability||-|+|DATUM|-|
+|Use of standard parts||-|-|DATUM|-|
+|cost||-|+|DATUM|+|
 |+ score||||DATUM||
 |- score||||DATUM||
 |total||||DATUM||
