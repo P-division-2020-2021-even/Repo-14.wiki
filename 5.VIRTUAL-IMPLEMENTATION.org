@@ -84,7 +84,7 @@
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/complete%20setup.png]]
 
 ** ANIMATION
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Storyboard2.wmv]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Untitled%20Project.gif]]
 
 * MOTOR SIZING
 * 1.SERVO MOTOR>
