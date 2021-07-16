@@ -24,16 +24,16 @@
 * 5.2 FLOW CHART
 
 * STORING UNIT.
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/STORAGE%20UNIT%20%5E.jpg]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0005.jpg?raw=true]]
 
 * LAUNCHING UNIT.
- [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/LAUNCHING%20UNIT%5E.jpg]]
+ [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0004.jpg?raw=true]]
 
 * NOTIFICATION UNIT.
-  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/NOTIFICATION%20UNIT%20%5E.jpg]]
+  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0006.jpg?raw=true]]
 
 * INTEGRATED FLOW CHART.
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/integrated%20flow%20chart.jpg]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0007.jpg?raw=true]]
 
 * 5.3 CIRCUIT DIAGRAM
 
@@ -50,35 +50,32 @@
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/overall%20circuit%20.png]]
 
 ** 5.4 SUB PARTS
+  ** launching unit.
 *** BASE
-[[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base%201.png]]
+    [[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base%201.png]]
+*** BASE of launching unit
+[[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base.png]]
+*** LAUNCHING UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20launching%20unit.png]]
+*** DC MOTOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
+*** DC MOTOR WHEEL
+[[https://user-images.githubusercontent.com/83578582/123250441-ad111f80-d507-11eb-88c0-9e7d55df6d35.png]]
 
+** STORAGE UNIT
 *** HOLDING UNIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.png]]
 
 *** FRISBEE HOLDER
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.png]]
 
-*** BASE of launching unit
-[[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base.png]]
-
-*** LAUNCHING UNIT
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20launching%20unit.png]]
-
-*** DC MOTOR
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
-
+** NOTIFICATION UNIT
 *** ARDUINO UNO
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/ARDUINO%20UNO%20XD%20%5E.png]]
-
-*** NOTIFICATIOPN UNIT
 *** 1.INDICATION
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/indication%20unit.jpg]]
 *** 2. BULB
 [[https://user-images.githubusercontent.com/83578582/123421608-aef7e300-d5da-11eb-8211-f30b5cc12be8.png]]
-
-*** DC MOTOR WHEEL
-[[https://user-images.githubusercontent.com/83578582/123250441-ad111f80-d507-11eb-88c0-9e7d55df6d35.png]]
 
 ** ASSEMBLY
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/complete%20setup.png]]
