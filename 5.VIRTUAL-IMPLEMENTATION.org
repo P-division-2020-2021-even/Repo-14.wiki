@@ -83,6 +83,9 @@
 ** ASSEMBLY
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/complete%20setup.png]]
 
+** ANIMATION
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Storyboard2.wmv]]
+
 * MOTOR SIZING
 * 1.SERVO MOTOR>
 * Mass of body it holds (m) = 0.4 Kg
