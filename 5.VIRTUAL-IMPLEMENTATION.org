@@ -1,32 +1,4 @@
-* 5.1 FLOW CHART
-
-* STORING UNIT.
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0005.jpg]]
-
-* LAUNCHING UNIT.
- [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0004.jpg]]
-
-* NOTIFICATION UNIT.
-  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0006.jpg]]
-
-* INTEGRATED FLOW CHART.
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0007.jpg]]
-
-* 5.2 CIRCUIT DIAGRAM
-
-** LAUNCHING UNIT CIRCUIT
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/launching%20unit%20circuit.png]]
-
-** STORING UNIT CIRCUIT
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Sensing%20the%20frisbeee.png]]
-
-** CIRCUIT FOR FRISBEE MOVING UNIT
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pushing%20the%20frisbee.png]] 
-
-** OVER ALL CIRCUIT
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/overall%20circuit%20.png]]
-
-** 5.3 SUB PARTS
+** 5.1 SUB PARTS
 ** launching unit.
 *** BASE
     [[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base%201.png]]
@@ -63,6 +35,36 @@
 ** ANIMATION
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/reverse%20animation.gif]]
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/video%20of%20working%20of%20frisbee%20launcher.gif]]
+
+* 5.2 FLOW CHART
+
+* STORING UNIT.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0005.jpg]]
+
+* LAUNCHING UNIT.
+ [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0004.jpg]]
+
+* NOTIFICATION UNIT.
+  [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0006.jpg]]
+
+* INTEGRATED FLOW CHART.
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210716-WA0007.jpg]]
+
+* 5.3 CIRCUIT DIAGRAM
+
+** LAUNCHING UNIT CIRCUIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/launching%20unit%20circuit.png]]
+
+** STORING UNIT CIRCUIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Sensing%20the%20frisbeee.png]]
+
+** CIRCUIT FOR FRISBEE MOVING UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pushing%20the%20frisbee.png]] 
+
+** OVER ALL CIRCUIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/overall%20circuit%20.png]]
+
+
 
 
 * 5.4
