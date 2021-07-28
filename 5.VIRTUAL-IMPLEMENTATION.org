@@ -31,13 +31,12 @@
 *** BASE
     [[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base%201.png]]
 *** BASE of launching unit
-[[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base.png]]
-*** LAUNCHING UNIT
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20launching%20unit.png]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/lauuncher%20base%202.0.png]]
+
 *** DC MOTOR
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
 *** DC MOTOR WHEEL
-[[https://user-images.githubusercontent.com/83578582/123250441-ad111f80-d507-11eb-88c0-9e7d55df6d35.png]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tyre2.0.png]]
 
 ** STORAGE UNIT
 *** HOLDING UNIT
@@ -45,6 +44,8 @@
 
 *** FRISBEE HOLDER
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.png]]
+*** FRISBEE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%202.0.png]]
 
 ** NOTIFICATION UNIT
 *** ARDUINO UNO
@@ -57,7 +58,7 @@
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/download.png]]
 
 ** ASSEMBLY
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/complete%20setup.png]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20launcher%202.0.png]]
 
 ** ANIMATION
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Untitled%20Project%20(1).gif]]
