@@ -51,6 +51,17 @@
 |7|parts of the machine|screw's|remote| switch's|socket's|
 |||[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/screws.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/remote.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/switches.jpg]]|[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/sockets.jpg]]|	
 
+* concept design
+** Design 1
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0004.jpg]]
+** Design 2
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0006.jpg]]
+** Design 3
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0005.jpg]]
+** Design 4
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0007.jpg]]
+
+
 
 
 
