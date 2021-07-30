@@ -31,7 +31,7 @@ precise, controlled manner|
 
 
 *** 1.2 constraint
-|SI NO	|FUNCTIONS|
+|SI NO	|constraint's|
 |1|	There should be no special features in the machine|
 |2|	The machine should be semi automatic|
 |3|	The machine should have timer|
