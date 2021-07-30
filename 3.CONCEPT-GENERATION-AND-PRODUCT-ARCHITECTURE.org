@@ -1,0 +1,38 @@
+* All identified fuction
+|Serial no|	Functions|
+|1.|	Storing the Frisbee|
+|2.|	Holding the Frisbee|
+|3.|	Releasing one Frisbee at a time|
+|4.|	Throwing the Frisbee|
+|5.|	Motor to provide speed to Frisbee|
+|6.|	Moving disc in path|
+|7.|	Moving the machine|
+|8.|	elevating the platform|
+|9.|	changing direction of machine|
+|10.|	Casing the Machine|
+|11.|	Keeping a count of a Frisbee is thrown|
+
+* D. Sub system identified
+|Base	|Launching Unit|	Frisbee storage unit|
+|Material interaction|	yes|	--|
+|Data Interaction	|--|	--|
+|Spatial Interaction	|--	|--|	
+
+
+|Launching Unit	|Base	|Frisbee storage unit|
+|Material interaction	|yes|	yes|
+|Data Interaction	|--|	yes|
+|Spatial Interaction	|--	|yes|
+
+
+|Disc storage unit_	|Base|	Launching Unit|
+|Material interaction|	--|	yes|
+|Data Interaction|	--|	yes|
+|Spatial Interaction	|--|	yes|
+
+
+
+
+
+				
+
