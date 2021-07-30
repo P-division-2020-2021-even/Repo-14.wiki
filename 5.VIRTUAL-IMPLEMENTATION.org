@@ -17,7 +17,13 @@
 *** FRISBEE HOLDER
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.png]]
 *** FRISBEE
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%202.0.png]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%202.0.png]].
+
+* NOTIFICATION UNIT.
+  ** BULB
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/bulb%20%40%40.png]]
+  ** PIR SENSOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pir%20sensor.png]]
 
 ** ASSEMBLY
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20launcher%202.0.png]]
@@ -26,17 +32,29 @@
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/reverse%20animation.gif]]
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/video%20of%20working%20of%20frisbee%20launcher.gif]]
 
-*** 3D model parts(.ipt)
-** FRISBEE HOLDER
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.ipt]]
-** FRISBEE
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbeeeeeeee.ipt]]
-** TABLE
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.ipt]]
+* 3D model parts(.ipt)
+  *  LAUNCHING UNIT
 ** BASE
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/base.ipt]]
 ** WHEEL
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/new%20wheel.ipt]]
+** TABLE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.ipt]]
+** BASE PLATE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/base%20plate.ipt]]
+
+* STORING UNIT
+** FRISBEE HOLDER
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.ipt]]
+** FRISBEE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbeeeeeeee.ipt]]
+
+* NOTIFICATION UNIT
+** BULB
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/bulb.ipt]]
+** PIR SENSOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pir%20sensor.ipt]]
+
 ** Assembly
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Assembly1.iam]]
 
