@@ -38,7 +38,7 @@
 ** WHEEL
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/new%20wheel.ipt]]
 ** Assembly
-[[]]
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Assembly1.iam]]
 
 * 5.2 FLOW CHART
 
