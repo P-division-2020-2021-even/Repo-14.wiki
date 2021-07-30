@@ -31,3 +31,6 @@
 ||Portability|-|It is not portable compared to Design 3|
 ||Use of standard parts|-|No standard parts|
 ||Cost|+|Cost is not affordable|
+
+* C. The concept we have selected is Design concept 3
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/IMG-20210531-WA0005.jpg]]
