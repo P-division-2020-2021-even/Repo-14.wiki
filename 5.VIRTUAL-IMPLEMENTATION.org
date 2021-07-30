@@ -20,9 +20,9 @@
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%202.0.png]].
 
 * NOTIFICATION UNIT.
-  ** BULB
+** BULB
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/bulb%20%40%40.png]]
-  ** PIR SENSOR
+** PIR SENSOR
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pir%20sensor.png]]
 
 ** ASSEMBLY
@@ -57,6 +57,9 @@
 
 ** Assembly
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/Assembly1.iam]]
+
+** ZIP FOLDER
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/3D%20MODEL%20ZIP%20FOLDER.zip]]
 
 * 5.2 FLOW CHART
 
