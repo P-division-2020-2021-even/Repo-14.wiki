@@ -19,22 +19,26 @@
 *** FRISBEE
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%202.0.png]]
 
-** NOTIFICATION UNIT
-*** ARDUINO UNO
-[[https://user-images.githubusercontent.com/83688230/122910076-6f7b8d80-d373-11eb-8b2b-72644e59b59b.png]]
-*** 1.INDICATION
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/indication%20unit.jpg]]
-*** 2. BULB
-[[https://user-images.githubusercontent.com/83578582/123421608-aef7e300-d5da-11eb-8211-f30b5cc12be8.png]]
-*** IR SENSOR
-[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/download.png]]
-
 ** ASSEMBLY
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20launcher%202.0.png]]
 
 ** ANIMATION
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/reverse%20animation.gif]]
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/video%20of%20working%20of%20frisbee%20launcher.gif]]
+
+*** 3D model parts(.ipt)
+** FRISBEE HOLDER
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.ipt]]
+** FRISBEE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbeeeeeeee.ipt]]
+** TABLE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.ipt]]
+** BASE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/base.ipt]]
+** WHEEL
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/new%20wheel.ipt]]
+** Assembly
+[[]]
 
 * 5.2 FLOW CHART
 
@@ -63,9 +67,6 @@
 
 ** OVER ALL CIRCUIT
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/new%20integrated%20circuit%40%40%40%40%40%40%40%40%40.png]]
-
-
-
 
 * 5.4
 * BILL OF MATERIAL REQUIRED
