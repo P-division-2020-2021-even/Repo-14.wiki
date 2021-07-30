@@ -1,0 +1,29 @@
+** 5.1 SUB PARTS
+** launching unit.
+*** BASE
+    [[https://github.com/P-Division-2019-2020-Even/Repo-15/raw/master/Base%201.png]]
+*** BASE of launching unit
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/lauuncher%20base%202.0.png]]
+
+*** DC MOTOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/DC%20motor.jpg]]
+*** DC MOTOR WHEEL
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tyre2.0.png]]
+
+** STORAGE UNIT
+*** HOLDING UNIT
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/tABLE.png]]
+
+*** FRISBEE HOLDER
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/cyan%20frisbee%20holder.png]]
+*** FRISBEE
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%202.0.png]].
+
+* NOTIFICATION UNIT.
+** BULB
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/bulb%20%40%40.png]]
+** PIR SENSOR
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/pir%20sensor.png]]
+
+** ASSEMBLY
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20launcher%202.0.png]]
