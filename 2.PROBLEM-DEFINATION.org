@@ -1,9 +1,5 @@
 *NEED STATMENT* 
-There is a need of Frisbee Throwing Machine which is used to play with dog. the frisbee is sporting item whenever thrown the dog bring it back
-
-   The machine should be light weight, and it should be able to controlled semi-automatic. it should work on battery and be chargeable.
-
-It should be able to store some of the frisbee in it and send frisbee one by one to a path through which the frisbee gets the acceleration and then it fly in air. It should consist an option of entering angle and speed or distance to be travelled by the frisbee as the person needs. it should send the frisbee to the path one by one at some interval of time such that the previous frisbee is launched from that machine.
+Design a semiautomatic frizbee launching machine, which is easy to use, durable, portable, convenient to carry, and should throw the frizbee at  the accurate point. The machine should not exceedthe weight of 4kgs the cost of the machine should be less than 5000 rupees, should have the dimension of 30×30×30 should be able to throw the frizbee with at least 1mshould at least work continuously for half to one hrs, should have the range less than 20 feet. the frizbees  are stored in the storing unit and also it should be able to indicate if there is no frizbee in the machine and launch at different angles.
 
 The machines cost should be of under 4000 rupees and should be made in 2 weeks of duration. It should be able to store and throw the frisbee of the 1ft diameter. 
 
