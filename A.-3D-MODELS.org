@@ -27,3 +27,6 @@
 
 ** ASSEMBLY
 [[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/frisbee%20launcher%202.0.png]]
+
+** ANIMATION
+[[https://github.com/P-division-2020-2021-even/Repo-14/blob/main/reverse%20animation.gif]]
